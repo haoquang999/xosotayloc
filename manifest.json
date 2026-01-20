@@ -1,0 +1,18 @@
+
+{
+  "name": "Xổ Số Tây Lộc - Mừng Xuân",
+  "short_name": "Xổ Số Tây Lộc",
+  "description": "Ứng dụng quay số chuyên nghiệp cho Giáo Xứ Tây Lộc",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F5F2ED",
+  "theme_color": "#8B0000",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2311/2311511.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
